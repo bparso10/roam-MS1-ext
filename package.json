@@ -1,0 +1,17 @@
+{
+  "name": "roam-ai-chat-sidebar",
+  "version": "1.0.0",
+  "description": "AI Chat Sidebar for Roam Research - Inspired by Obsidian Copilot",
+  "main": "extension.js",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --watch",
+    "serve": "npx http-server . --port 8789 --cors -c-1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "http-server": "^14.1.1",
+    "typescript": "^5.3.0"
+  },
+  "license": "MIT"
+}

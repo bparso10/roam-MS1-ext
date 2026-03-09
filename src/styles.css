@@ -1,0 +1,594 @@
+/* Roam AI Chat Sidebar Styles */
+
+.rac-sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  overflow: hidden;
+}
+
+/* Header */
+.rac-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e8e8e8;
+  background: #fafafa;
+  flex-shrink: 0;
+}
+
+.rac-header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rac-logo {
+  color: #137cbd;
+}
+
+.rac-header-title {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.rac-header-right {
+  display: flex;
+  gap: 4px;
+}
+
+.rac-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+  transition: all 0.15s ease;
+}
+
+.rac-icon-btn:hover {
+  background: #e8e8e8;
+  color: #333;
+}
+
+/* Context badge */
+.rac-context-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  margin: 8px 12px 0;
+  background: #e8f4fd;
+  border: 1px solid #b3d9f2;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #0d5a8e;
+  flex-shrink: 0;
+}
+
+.rac-context-remove {
+  margin-left: auto;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #0d5a8e;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+.rac-context-remove:hover {
+  color: #d32f2f;
+}
+
+/* Error banner */
+.rac-error {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  margin: 8px 12px 0;
+  background: #fdecea;
+  border: 1px solid #f5c6cb;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #c62828;
+  flex-shrink: 0;
+}
+
+.rac-error-close {
+  margin-left: auto;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #c62828;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0 2px;
+}
+
+/* Messages area */
+.rac-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Empty state */
+.rac-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  flex: 1;
+}
+
+.rac-empty-icon {
+  margin-bottom: 16px;
+}
+
+.rac-empty-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 8px;
+}
+
+.rac-empty-subtitle {
+  font-size: 13px;
+  color: #888;
+  margin: 0 0 16px;
+  line-height: 1.4;
+}
+
+.rac-empty-hint {
+  font-size: 12px;
+  color: #aaa;
+  margin: 0;
+  font-style: italic;
+}
+
+/* Message bubbles */
+.rac-message {
+  display: flex;
+  flex-direction: column;
+  max-width: 95%;
+}
+
+.rac-message-user {
+  align-self: flex-end;
+}
+
+.rac-message-assistant {
+  align-self: flex-start;
+}
+
+.rac-message-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.rac-message-role {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #888;
+}
+
+.rac-message-content {
+  padding: 10px 14px;
+  border-radius: 12px;
+  line-height: 1.5;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.rac-message-user .rac-message-content {
+  background: #137cbd;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.rac-message-assistant .rac-message-content {
+  background: #f0f0f0;
+  color: #1a1a1a;
+  border-bottom-left-radius: 4px;
+}
+
+.rac-message-assistant .rac-message-content strong {
+  font-weight: 600;
+}
+
+/* Inline code */
+.rac-inline-code {
+  background: rgba(0, 0, 0, 0.08);
+  padding: 2px 5px;
+  border-radius: 3px;
+  font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+  font-size: 12px;
+}
+
+.rac-message-user .rac-inline-code {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Code blocks */
+.rac-code-block {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 8px 0;
+  overflow-x: auto;
+  font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.rac-code-block code {
+  background: none;
+  padding: 0;
+}
+
+/* Typing indicator */
+.rac-typing-indicator {
+  display: inline-block;
+  color: #888;
+  font-size: 16px;
+  animation: rac-blink 1.2s infinite;
+  margin-top: 4px;
+}
+
+@keyframes rac-blink {
+  0%, 20% { opacity: 0.2; }
+  50% { opacity: 1; }
+  80%, 100% { opacity: 0.2; }
+}
+
+/* Input area */
+.rac-input-container {
+  border-top: 1px solid #e8e8e8;
+  padding: 8px 12px 12px;
+  background: #fafafa;
+  flex-shrink: 0;
+}
+
+.rac-input-toolbar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rac-context-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #666;
+  transition: all 0.15s ease;
+}
+
+.rac-context-btn:hover {
+  border-color: #137cbd;
+  color: #137cbd;
+}
+
+.rac-context-btn.rac-context-active {
+  background: #e8f4fd;
+  border-color: #137cbd;
+  color: #0d5a8e;
+}
+
+.rac-input-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.rac-textarea {
+  flex: 1;
+  resize: none;
+  border: 1px solid #d0d0d0;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  line-height: 1.4;
+  outline: none;
+  transition: border-color 0.15s ease;
+  max-height: 150px;
+  background: #fff;
+}
+
+.rac-textarea:focus {
+  border-color: #137cbd;
+  box-shadow: 0 0 0 2px rgba(19, 124, 189, 0.15);
+}
+
+.rac-textarea:disabled {
+  opacity: 0.6;
+  background: #f5f5f5;
+}
+
+.rac-send-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: #137cbd;
+  color: #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+}
+
+.rac-send-btn:hover:not(:disabled) {
+  background: #0d5a8e;
+}
+
+.rac-send-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Settings modal */
+.rac-settings-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+
+.rac-settings-modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 420px;
+  max-width: 90vw;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.rac-settings-title {
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.rac-settings-group {
+  margin-bottom: 16px;
+}
+
+.rac-settings-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.rac-select,
+.rac-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.rac-select:focus,
+.rac-input:focus {
+  border-color: #137cbd;
+  box-shadow: 0 0 0 2px rgba(19, 124, 189, 0.15);
+}
+
+.rac-system-prompt {
+  min-height: 80px;
+}
+
+.rac-settings-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.rac-btn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.rac-btn-primary {
+  background: #137cbd;
+  color: #fff;
+}
+
+.rac-btn-primary:hover {
+  background: #0d5a8e;
+}
+
+.rac-btn-secondary {
+  background: #e8e8e8;
+  color: #333;
+}
+
+.rac-btn-secondary:hover {
+  background: #d0d0d0;
+}
+
+/* Sidebar toggle button (injected into Roam topbar) */
+.rac-topbar-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #5c7080;
+  margin: 0 2px;
+}
+
+.rac-topbar-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #137cbd;
+}
+
+.rac-topbar-btn.rac-active {
+  color: #137cbd;
+  background: rgba(19, 124, 189, 0.1);
+}
+
+/* Right sidebar panel container */
+.rac-panel-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+/* Scrollbar styling */
+.rac-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.rac-messages::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.rac-messages::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 3px;
+}
+
+.rac-messages::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+/* Dark theme support (matches Roam's dark mode) */
+.bp3-dark .rac-sidebar,
+[data-theme="dark"] .rac-sidebar {
+  background: #1e1e1e;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-header,
+[data-theme="dark"] .rac-header {
+  background: #252525;
+  border-bottom-color: #333;
+}
+
+.bp3-dark .rac-header-title,
+[data-theme="dark"] .rac-header-title {
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-icon-btn,
+[data-theme="dark"] .rac-icon-btn {
+  color: #aaa;
+}
+
+.bp3-dark .rac-icon-btn:hover,
+[data-theme="dark"] .rac-icon-btn:hover {
+  background: #333;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-message-assistant .rac-message-content,
+[data-theme="dark"] .rac-message-assistant .rac-message-content {
+  background: #2a2a2a;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-input-container,
+[data-theme="dark"] .rac-input-container {
+  background: #252525;
+  border-top-color: #333;
+}
+
+.bp3-dark .rac-textarea,
+[data-theme="dark"] .rac-textarea {
+  background: #1e1e1e;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-settings-modal,
+[data-theme="dark"] .rac-settings-modal {
+  background: #2a2a2a;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-settings-title,
+[data-theme="dark"] .rac-settings-title {
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-select,
+.bp3-dark .rac-input,
+[data-theme="dark"] .rac-select,
+[data-theme="dark"] .rac-input {
+  background: #1e1e1e;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+.bp3-dark .rac-context-btn,
+[data-theme="dark"] .rac-context-btn {
+  background: #2a2a2a;
+  border-color: #444;
+  color: #aaa;
+}
+
+.bp3-dark .rac-error,
+[data-theme="dark"] .rac-error {
+  background: #3d1f1f;
+  border-color: #5c2f2f;
+  color: #ff6b6b;
+}
